@@ -339,12 +339,3 @@ Open an issue or pull request — all skill levels welcome.
 
 ---
 
-## 📜 License
-
-MIT License — free to use, modify, and distribute.
-
----
-
-<p align="center">
-  <em>⚔ Forged with fire. Wielded with purpose. ⚔</em>
-</p>
